@@ -5,145 +5,336 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Pánské kadeřnictví v Ostravě — Ostrava</title>
-<meta name="description" content="Pánské střihy, úprava vousů a klasické kadeřnické služby. Zavolejte a domluvíme termín.">
+<title>Hair Atelier Martyn Mitter — Ostrava</title>
+<meta name="description" content="Hair Atelier Martyn Mitter — Kaderníctvo / kozmetika, Ostrava.">
 <style>
-*,*::before,*::after{box-sizing:border-box}
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/fraunces-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/fraunces-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/public-sans-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/public-sans-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
 :root{
-  --bg:#08090c;--surface:#101318;--surface2:#161a21;--text:#f4f6fb;--muted:#9aa3b2;
-  --accent:#7cf03d;--accent2:#22c99a;--on-accent:#06120a;--line:rgba(255,255,255,.10);--glow:rgba(124,240,61,.24);
-  --r-sm:12px;--r-md:16px;--r-lg:24px;--r-xl:32px;--pill:999px;
-  --shadow-s:0 1px 2px rgba(0,0,0,.04),0 8px 24px -18px rgba(0,0,0,.35);
-  --shadow-m:0 24px 60px -32px rgba(0,0,0,.45);
-  --wrap:1200px;
+  --bg:#DED2BC;--surface:#E7DCCB;--surface2:#EFE7D8;--topbar-bg:transparent;
+  --text:#14342B;--muted:#4A5C54;
+  --accent:#C6882A;--accent2:#A96F1F;--on-accent:#1B1A15;
+  --line:#C6B79C;
+  --ink:#14342B;--ink-text:#EFE7D8;--ink-muted:rgba(239,231,216,.76);--ink-btn-bg:#EFE7D8;--ink-btn-text:#14342B;--ink-btn-bg-hover:#DED2BC;
+  --radius:8px;--h1-size:clamp(2.3rem,6vw,4.2rem);
+  --body-font:'Public Sans',system-ui,sans-serif;--display-font:'Fraunces',Georgia,serif;
+  --display-weight:600;--display-tracking:-.01em;
 }
+:root{--accent:#C4707F;--accent2:#9C5361;}
+
+*,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body-font);font-size:17px;line-height:1.55;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{margin:0;line-height:1.06;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(34px,5.4vw,64px)}
-h2{font-size:clamp(26px,3.6vw,44px)}
-h3{font-size:20px;line-height:1.25;letter-spacing:-.02em}
+h1,h2,h3{margin:0;font-family:var(--display-font);font-weight:var(--display-weight);letter-spacing:var(--display-tracking);line-height:1.06;text-wrap:balance}
+h1{font-size:var(--h1-size)}
+h2{font-size:clamp(1.5rem,3vw,2.3rem)}
+h3{font-size:1.06rem;line-height:1.25;letter-spacing:0}
 p{margin:0}
-.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 clamp(20px,4vw,32px)}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 clamp(20px,4vw,32px)}
 .muted{color:var(--muted)}
-section{padding:clamp(40px,5.5vw,76px) 0}
-section.tight{padding:clamp(20px,3vw,40px) 0}
+section{padding:clamp(38px,5vw,68px) 0}
+section.tight{padding:clamp(22px,3vw,38px) 0}
 section.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.eyebrow::before{content:"";width:6px;height:6px;border-radius:var(--pill);background:var(--accent)}
-.sec-top{max-width:760px;margin-bottom:clamp(28px,4vw,48px)}
-.sec-top h2{margin-top:14px}
-.sec-top p{margin-top:14px;font-size:18px;color:var(--muted)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+/* Подпись блока. Раньше это был капс с цветной точкой — самый узнаваемый
+   признак сгенерированной страницы. Теперь это короткая строка с линией,
+   которая честно отделяет блок. */
+.eyebrow{display:inline-block;font-size:.85rem;font-weight:600;color:var(--accent);padding-bottom:5px;border-bottom:1px solid var(--accent)}
+.sec-top{max-width:760px;margin-bottom:clamp(26px,4vw,44px)}
+.sec-top h2{margin-top:16px}
+.sec-top p{margin-top:14px;font-size:1.04rem;color:var(--muted)}
 .sec-center{margin-left:auto;margin-right:auto;text-align:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border:0;border-radius:var(--pill);font:600 16px/1 inherit;cursor:pointer;white-space:nowrap;transition:transform .18s ease,box-shadow .18s ease}
-.btn-main{background:var(--accent);color:var(--on-accent);box-shadow:0 14px 30px -16px var(--glow),0 2px 6px -2px var(--glow)}
-.btn-main:hover{transform:translateY(-2px)}
-.btn-ghost{background:var(--surface2);color:var(--text);border:1px solid var(--line)}
-.btn-ghost:hover{transform:translateY(-2px)}
-.btn-sm{min-height:46px;padding:0 22px;font-size:15px}
-.topbar{background:var(--surface);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:46px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:1px solid transparent;border-radius:var(--radius);font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+.btn-main{background:var(--accent);color:var(--on-accent)}
+.btn-main:hover{background:var(--accent2)}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn-sm{min-height:44px;padding:0 20px;font-size:.95rem}
+.topbar{background:var(--topbar-bg);border-bottom:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;flex-wrap:wrap}
 .topbar a{color:var(--text);font-weight:600}
-.site-head{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
-.site-head .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:72px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.02em;font-size:17px}
-.mark{width:34px;height:34px;border-radius:var(--r-sm);background:linear-gradient(140deg,var(--accent),var(--accent2));box-shadow:0 10px 22px -12px var(--glow);flex:0 0 auto}
-.hero{padding:clamp(28px,4vw,56px) 0 clamp(32px,4.5vw,64px)}
-.hero-in{display:grid;gap:clamp(32px,4vw,56px)}
-.hero-cols{display:grid;gap:clamp(32px,4vw,64px);align-items:center}
-@media(min-width:960px){.hero-cols{grid-template-columns:1.05fr .95fr}}
-.hero-center{max-width:860px;margin:0 auto;text-align:center}
-.hero-center .cta{justify-content:center}
-.hero h1{margin-top:22px}
-.hero .lead{margin-top:20px;font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:62ch}
+.site-head{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--display-font);font-weight:var(--display-weight);font-size:1.05rem;letter-spacing:var(--display-tracking)}
+.mark{width:11px;height:11px;background:var(--accent);flex:0 0 auto}
+.hero{padding:clamp(30px,4.5vw,64px) 0}
+.hero-in{display:grid;gap:clamp(28px,4vw,52px)}
+.hero-cols{display:grid;gap:clamp(28px,4vw,56px);align-items:start}
+@media(min-width:960px){.hero-cols{grid-template-columns:1.15fr .85fr}}
+.hero-center{max-width:820px;margin:0 auto;text-align:center}
+.hero h1{margin-top:20px}
+.hero .lead{margin-top:18px;font-size:clamp(1.02rem,1.4vw,1.14rem);color:var(--muted);max-width:60ch}
 .hero-center .lead{margin-left:auto;margin-right:auto}
-.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:var(--pill);background:var(--surface);border:1px solid var(--line);font-size:14px;font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .hero-center .cta{justify-content:center}
-.under-cta{margin-top:16px;font-size:14px;color:var(--muted)}
-.price-tag{display:inline-flex;align-items:baseline;gap:12px;margin-top:26px;padding:14px 22px;border-radius:var(--r-md);background:var(--surface2);border:1px solid var(--line);box-shadow:var(--shadow-s)}
-.price-tag span{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.price-tag b{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em}
-.metrics{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
-@media(min-width:720px){.metrics{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
-.metric{background:var(--surface2);padding:clamp(22px,3vw,34px)}
-.metric-v{font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.03em}
-.metric-l{margin-top:6px;font-size:15px;color:var(--muted)}
-.svc-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
-.svc{background:var(--surface2);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(22px,2.4vw,30px);box-shadow:var(--shadow-s);transition:transform .2s ease,box-shadow .2s ease}
-.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow-m)}
-.svc-n{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--pill);background:var(--surface);border:1px solid var(--line);font-size:14px;font-weight:800;color:var(--accent);margin-bottom:18px}
-.svc h3{margin-bottom:10px}
-.svc-strip{display:grid;gap:16px;margin-top:clamp(28px,4vw,44px);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-.split{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);font-size:.9rem;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.under-cta{margin-top:14px;font-size:.9rem;color:var(--muted)}
+.price-tag{display:inline-flex;align-items:baseline;gap:12px;margin-top:24px;padding:12px 20px;background:var(--surface);border:1px solid var(--line)}
+.price-tag span{font-size:.85rem;color:var(--muted);font-weight:600}
+.price-tag b{font-family:var(--display-font);font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.metrics{display:grid;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media(min-width:720px){.metrics{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+.metric{background:var(--bg);padding:clamp(20px,3vw,30px)}
+.metric-v{font-family:var(--display-font);font-size:clamp(1.5rem,2.6vw,2rem);font-weight:var(--display-weight)}
+.metric-l{margin-top:6px;font-size:.95rem;color:var(--muted)}
+/* Услуги — строки, разделённые линией, а не одинаковые карточки с тенью. */
+.svc-grid{display:grid;grid-template-columns:1fr}
+@media(min-width:760px){.svc-grid{grid-template-columns:repeat(2,1fr);column-gap:clamp(28px,4vw,56px)}}
+.svc{padding:22px 0;border-top:1px solid var(--line)}
+.svc-n{display:block;font-family:var(--display-font);font-size:.95rem;font-weight:600;color:var(--accent);margin-bottom:10px}
+.svc h3{margin-bottom:8px}
+.svc p{color:var(--muted)}
+.svc-strip{display:grid;gap:0;margin-top:clamp(24px,3vw,40px)}
+@media(min-width:760px){.svc-strip{grid-template-columns:repeat(2,1fr);column-gap:clamp(28px,4vw,56px)}}
+.split{display:grid;gap:clamp(26px,4vw,52px);align-items:start}
 @media(min-width:960px){.split{grid-template-columns:1fr 1fr}}
-.panel{background:var(--surface2);border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(24px,3vw,44px);box-shadow:var(--shadow-s)}
-ul.checks{list-style:none;margin:0;padding:0;display:grid;gap:16px}
-ul.checks li{display:flex;gap:14px;align-items:flex-start;font-size:17px}
-.ic{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:var(--pill);font-size:14px;font-weight:800}
-.ic-ok{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
-.faq{max-width:860px;margin:0 auto;border-top:1px solid var(--line)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,34px)}
+ul.checks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+ul.checks li{display:flex;gap:12px;align-items:flex-start;font-size:1.02rem}
+.ic{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;color:var(--accent)}
+.ic svg{width:17px;height:17px;display:block}
+.faq{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
 .faq-item{border-bottom:1px solid var(--line)}
-.faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;cursor:pointer;font-size:18px;font-weight:700;list-style:none}
+.faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 2px;cursor:pointer;font-family:var(--display-font);font-size:1.05rem;font-weight:var(--display-weight);list-style:none}
 .faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary i{position:relative;width:22px;height:22px;flex:0 0 auto;border-radius:var(--pill);background:var(--surface);border:1px solid var(--line)}
-.faq-item summary i::before,.faq-item summary i::after{content:"";position:absolute;inset:50% 6px auto;height:2px;background:var(--accent);transform:translateY(-50%)}
-.faq-item summary i::after{transform:translateY(-50%) rotate(90deg);transition:transform .2s ease}
+.faq-item summary i{position:relative;width:18px;height:18px;flex:0 0 auto}
+.faq-item summary i::before,.faq-item summary i::after{content:"";position:absolute;inset:50% 0 auto;height:1px;background:var(--accent);transform:translateY(-50%)}
+.faq-item summary i::after{transform:translateY(-50%) rotate(90deg)}
 .faq-item[open] summary i::after{transform:translateY(-50%) rotate(0)}
-.faq-item p{padding:0 4px 26px;font-size:16px;max-width:70ch}
-ul.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;font-size:17px}
+.faq-item p{padding:0 2px 22px;color:var(--muted);max-width:70ch}
+ul.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:1.02rem}
 ul.contact-list li{display:flex;gap:12px;align-items:flex-start}
-ul.contact-list a{font-weight:700}
-.hours{margin:0;font-size:15px;color:var(--muted);line-height:1.5}
-.cta-final{position:relative;overflow:hidden;border-radius:var(--r-xl);padding:clamp(36px,6vw,80px);background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);text-align:center;box-shadow:var(--shadow-m)}
-.cta-final::after{content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;background:radial-gradient(ellipse at center,rgba(255,255,255,.25),transparent 70%)}
-.cta-final h2,.cta-final p{position:relative}
-.cta-final p{margin-top:16px;font-size:18px;opacity:.92;max-width:56ch;margin-left:auto;margin-right:auto}
-.cta-final .cta{justify-content:center}
-.cta-final .btn-main{background:var(--on-accent);color:var(--accent);box-shadow:none}
-footer{border-top:1px solid var(--line);padding:clamp(32px,5vw,56px) 0;color:var(--muted);font-size:15px}
+ul.contact-list a{font-weight:600}
+.hours{margin:0;color:var(--muted);line-height:1.5}
+.cta-final{padding:clamp(30px,5vw,64px);background:var(--ink);color:var(--ink-text);border-radius:var(--radius)}
+.cta-final p{margin-top:14px;font-size:1.04rem;color:var(--ink-muted);max-width:56ch}
+.cta-final .cta{margin-top:24px}
+.cta-final .btn-main{background:var(--ink-btn-bg);color:var(--ink-btn-text)}
+.cta-final .btn-main:hover{background:var(--ink-btn-bg-hover)}
+footer{border-top:1px solid var(--line);padding:clamp(28px,4vw,48px) 0;color:var(--muted);font-size:.95rem}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:12px clamp(16px,4vw,24px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:12px clamp(16px,4vw,24px);background:var(--bg);border-top:1px solid var(--line)}
 .mobile-bar .btn{flex:1}
-@media(max-width:719px){.mobile-bar{display:flex}body{padding-bottom:84px}}
+@media(max-width:719px){.mobile-bar{display:flex}body{padding-bottom:80px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+
+/* Редакционная асимметрия и антиква: характер в типографике, не в декоре. */
+h1{line-height:1.02;font-variation-settings:'opsz' 132,'WONK' 1}
+h2,h3{line-height:1.08}
+.hero .lead{max-width:54ch}
+.hero-cols{align-items:end}
+@media(min-width:960px){.hero-cols{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+.mark{display:none}
+.panel{background:var(--surface2);border-color:var(--line)}
+.metric{background:transparent;padding-left:0}
+.cta-final{border-radius:var(--radius)}
+
+
+/* ── афиша ── */
+:root{--poster-pad:clamp(18px,4vw,44px)}
+body{overflow-x:hidden}
+/* Фон — материал, а не заливка. Мелкое зерно убирает ощущение «тупо
+   бежевого цвета на всю страницу»: цвет остаётся, но перестаёт быть плоским.
+   Зерно лежит в background-image самого body, то есть всегда под содержимым —
+   ничего не перекрывает. */
+body{background-color:var(--bg);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
+  background-repeat:repeat;background-attachment:fixed}
+
+/* Тёмная страница. Тот же макет, но фон — глубокий тон направления, а не
+   светлая бумага. Снимки на нём читаются сильнее. */
+body.tone-dark{--bg:var(--ink);--text:var(--ink-text);--muted:var(--ink-muted);--line:rgba(255,255,255,.16);--surface:rgba(255,255,255,.045);--surface2:rgba(255,255,255,.07)}
+body.tone-dark .poster-tape{background:rgba(0,0,0,.35)}
+body.tone-dark .poster-visit.on-dark{background:rgba(0,0,0,.28)}
+body.tone-dark .poster-bar{background:rgba(0,0,0,.6)}
+
+/* Чередование тонов: секции идут не подряд одним цветом, а волной. */
+section.toned{background:var(--surface)}
+.poster-tape{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.poster-tape .in{display:flex;align-items:center;gap:clamp(12px,3vw,30px);padding:11px var(--poster-pad);font-size:14px}
+.poster-tape .brand{font-family:var(--display-font);font-weight:var(--display-weight);font-size:16px;white-space:nowrap;letter-spacing:var(--display-tracking)}
+.poster-tape .state{display:inline-flex;align-items:center;gap:7px;color:var(--muted);white-space:nowrap}
+.poster-tape .state i{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.poster-tape .state[data-open="true"]{color:var(--text)}
+.poster-tape .state[data-open="true"] i{background:var(--accent)}
+.poster-tape .grow{flex:1 1 auto}
+.poster-tape a{white-space:nowrap;border-bottom:1px solid var(--accent);padding-bottom:1px}
+
+.poster-hero{position:relative;min-height:min(88vh,900px);display:flex;align-items:flex-end;overflow:hidden;background:var(--poster-hero-bg,var(--bg))}
+.poster-hero .object{position:absolute;top:50%;right:calc(var(--poster-pad) * -0.4);transform:translateY(-54%);width:min(52vw,720px);height:auto;filter:drop-shadow(0 40px 60px rgba(0,0,0,.45));z-index:1}
+.poster-hero .object-svg{position:absolute;top:46%;right:6%;transform:translateY(-50%);width:min(38vw,460px);color:var(--accent);z-index:1}
+.poster-hero .object-svg path,.poster-hero .object-svg circle,.poster-hero .object-svg ellipse,.poster-hero .object-svg rect{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.poster-hero .in{position:relative;z-index:2;width:100%;padding:0 var(--poster-pad) clamp(24px,4vw,48px)}
+.poster-hero h1{font-size:clamp(2.6rem,9.2vw,8rem);line-height:.92;max-width:15ch}
+.poster-hero .lead{margin-top:clamp(16px,2.4vw,26px);max-width:46ch;color:var(--muted);font-size:clamp(1.02rem,1.4vw,1.16rem)}
+.poster-hero .foot{display:flex;flex-wrap:wrap;gap:16px clamp(20px,4vw,50px);align-items:flex-end;justify-content:space-between;margin-top:clamp(22px,3.4vw,38px);border-top:1px solid var(--line);padding-top:18px}
+.poster-hero .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.poster-hero .hours{text-align:right}
+.poster-hero .hours .k{color:var(--muted);font-size:14px}
+.poster-hero .hours .v{font-family:var(--display-font);font-size:clamp(1.4rem,3vw,2.4rem);line-height:1.05;margin-top:4px}
+
+/* Движение привязано к прокрутке: предмет поворачивается, строка уезжает.
+   Если браузер такого не умеет — всё просто стоит на месте. */
+@supports (animation-timeline: scroll()){
+  @media (prefers-reduced-motion: no-preference){
+    .poster-hero .object,.poster-hero .object-svg{
+      animation:poster-turn linear both;animation-timeline:scroll(root block);animation-range:0 90vh;
+    }
+    .poster-hero h1{animation:poster-drift linear both;animation-timeline:scroll(root block);animation-range:0 90vh}
+    @keyframes poster-turn{from{transform:translateY(-54%) rotate(-7deg) scale(1.02)}to{transform:translateY(-46%) rotate(5deg) scale(.96)}}
+    @keyframes poster-drift{from{transform:none}to{transform:translate3d(-3%,0,0)}}
+  }
+}
+@media (prefers-reduced-motion: reduce){
+  .poster-hero .object,.poster-hero .object-svg,.poster-hero h1{animation:none!important;transform:none!important}
+}
+
+/* ── подвал ── */
+/* Подвал продолжает тёмный контактный блок: страница не обрывается светлой
+   полосой после тёмного блока. */
+footer.poster-foot{background:var(--ink);color:var(--ink-muted);border-top:0}
+footer.poster-foot a{color:var(--ink-text)}
+body.tone-dark footer.poster-foot{background:rgba(0,0,0,.28)}
+footer.poster-foot .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+
+.poster-sec{padding-top:clamp(34px,5vw,70px);padding-bottom:clamp(34px,5vw,70px)}
+.poster-sec h2{font-size:clamp(1.6rem,3.6vw,2.7rem);margin-bottom:clamp(20px,3vw,34px);max-width:24ch}
+.poster-rows{border-top:1px solid var(--line)}
+.poster-row{display:grid;gap:6px 30px;padding:clamp(18px,2.4vw,28px) 0;border-bottom:1px solid var(--line);
+  transition:background .25s ease,box-shadow .25s ease}
+/* Наведение: строка подсвечивается и получает акцентную полосу слева —
+   понятно, что это отдельный блок, а не одна длинная простыня. */
+.poster-row:hover{background:var(--surface);box-shadow:inset 3px 0 0 var(--accent)}
+@media(min-width:820px){.poster-row{grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr)}}
+.poster-row h3{font-size:clamp(1.2rem,2.2vw,1.7rem);line-height:1.1}
+.poster-row p{color:var(--muted);max-width:54ch}
+
+.poster-facts{display:grid;gap:clamp(16px,2.4vw,28px);list-style:none;margin:0;padding:0}
+@media(min-width:760px){.poster-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.poster-facts li{display:flex;gap:12px;align-items:flex-start;font-size:1.05rem}
+.poster-facts svg{width:18px;height:18px;flex:0 0 auto;color:var(--accent);margin-top:3px}
+
+.poster-numbers{display:grid;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media(min-width:720px){.poster-numbers{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}}
+.poster-numbers div{background:var(--bg);padding:clamp(18px,2.6vw,28px)}
+.poster-numbers b{display:block;font-family:var(--display-font);font-size:clamp(1.5rem,3vw,2.2rem);font-weight:var(--display-weight);line-height:1.05}
+.poster-numbers span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+
+.poster-faq{max-width:840px;border-top:1px solid var(--line)}
+.poster-faq details{border-bottom:1px solid var(--line)}
+.poster-faq summary{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 2px;cursor:pointer;font-family:var(--display-font);font-size:1.05rem;font-weight:var(--display-weight);list-style:none}
+.poster-faq summary::-webkit-details-marker{display:none}
+.poster-faq summary i{position:relative;width:18px;height:18px;flex:0 0 auto}
+.poster-faq summary i::before,.poster-faq summary i::after{content:"";position:absolute;inset:50% 0 auto;height:1px;background:var(--accent);transform:translateY(-50%)}
+.poster-faq summary i::after{transform:translateY(-50%) rotate(90deg)}
+.poster-faq details[open] summary i::after{transform:translateY(-50%) rotate(0)}
+.poster-faq p{padding:0 2px 22px;color:var(--muted);max-width:70ch}
+
+.poster-visit{padding-top:clamp(34px,5vw,70px);padding-bottom:clamp(40px,6vw,90px)}
+/* Контактный блок — тёмный. Это даёт ритм: светлый верх, тёмный низ, и
+   страница перестаёт быть одним ровным полотном. */
+.poster-visit.on-dark{background:var(--ink);color:var(--ink-text)}
+.poster-visit.on-dark h2{color:var(--ink-text)}
+.poster-visit.on-dark .k,.poster-visit.on-dark .poster-note{color:var(--ink-muted)}
+.poster-visit.on-dark ul svg{color:var(--accent)}
+.poster-visit.on-dark .poster-hours th,.poster-visit.on-dark .poster-hours td{
+  border-color:rgba(255,255,255,.16);color:var(--ink-text)}
+.poster-visit.on-dark .poster-hours tr[data-today]{color:var(--accent)}
+.poster-visit .grid{display:grid;gap:clamp(24px,4vw,56px)}
+@media(min-width:880px){.poster-visit .grid{grid-template-columns:1.05fr .95fr;align-items:start}}
+.poster-visit h2{font-size:clamp(1.6rem,3.6vw,2.7rem);margin-bottom:18px}
+.poster-phone{display:inline-block;font-family:var(--display-font);font-size:clamp(1.7rem,5.2vw,3.6rem);line-height:1.05;border-bottom:3px solid var(--accent);padding-bottom:4px}
+.poster-visit ul{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px;font-size:1.05rem}
+.poster-visit ul li{display:flex;gap:12px;align-items:flex-start}
+.poster-visit ul svg{width:18px;height:18px;flex:0 0 auto;color:var(--accent);margin-top:3px}
+.poster-visit .k{color:var(--muted);font-size:14px;display:block}
+.poster-hours{border-collapse:collapse;width:100%;max-width:460px}
+.poster-hours th,.poster-hours td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line);font-weight:400}
+.poster-hours tr:last-child th,.poster-hours tr:last-child td{border-bottom:0}
+.poster-hours td{text-align:right}
+.poster-hours tr[data-today]{color:var(--accent);font-weight:600}
+.poster-note{color:var(--muted);max-width:46ch;margin-top:26px}
+
+.poster-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;padding:12px var(--poster-pad) calc(12px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.poster-bar a{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--accent);color:var(--on-accent);padding:15px 18px;border-radius:var(--radius);font-weight:600}
+.poster-bar .state{font-weight:400;font-size:14px;opacity:.9}
+@media(max-width:719px){
+  .poster-bar{display:block}
+  .poster-tape .call{display:none}
+  .poster-hero .object{width:min(76vw,420px);right:-6vw;top:42%}
+  footer{padding-bottom:120px}
+}
+@media(max-width:719px){.poster-hero{min-height:auto;padding-top:36px}.poster-hero h1{font-size:clamp(2.2rem,11vw,3.4rem)}}
+
+
+
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><span>Ostrava</span><a href="tel:+420607792771">+420 607 792 771</a></div></div>
-<header class="site-head"><div class="wrap">
-  <div class="brand"><span class="mark"></span>Hair Atelier Martyn Mitter</div>
-  <a class="btn btn-main btn-sm" href="tel:+420607792771">Zavolat</a>
-</div></header>
-<main>
-<section class="hero"><div class="wrap"><div class="hero-cols">
-      <div><span class="eyebrow">Ostrava — pánské kadeřnictví</span><h1>Pánské kadeřnictví v Ostravě</h1><p class="lead">Pánské střihy, úprava vousů a klasické kadeřnické služby. Zavolejte a domluvíme termín.</p><div class="cta"><a class="btn btn-main" href="tel:+420607792771">Zavolat +420 607 792 771</a></div><p class="under-cta">Domluvíme termín, který vám bude vyhovovat.</p></div>
-      <div class="panel"><h3>Kontakt</h3><ul class="contact-list" style="margin-top:18px"><li><span class="ic ic-ok" aria-hidden="true">☎</span><a href="tel:+420607792771">+420 607 792 771</a></li><li><span class="ic ic-ok" aria-hidden="true">⌖</span><span>Střelniční 7/4</span></li><li><span class="ic ic-ok" aria-hidden="true">✉</span><a href="mailto:607792771@seznam.cz">607792771@seznam.cz</a></li><li><span class="ic ic-ok" aria-hidden="true">◔</span><p class="hours">Mo-Fr 07:00-18:00</p></li></ul></div>
-    </div></div></section>
-<section class="tight"><div class="wrap"><div class="metrics"><div class="metric"><div class="metric-v">Po–Pá 7–18</div><div class="metric-l">otevřeno každý pracovní den</div></div><div class="metric"><div class="metric-v">Ostrava</div><div class="metric-l">pánské kadeřnické ateliér</div></div><div class="metric"><div class="metric-v">Martyn Mitter</div><div class="metric-l">kadeřník</div></div></div></div></section>
-<section class="alt"><div class="wrap"><div class="sec-top">
-    <span class="eyebrow">Nabídka</span><h2>Co nabízíme</h2><p>Konkrétní služby a podmínky — bez skrytých poplatků.</p>
-  </div><div class="svc-grid"><article class="svc"><div class="svc-n">01</div><h3>Pánské střihy</h3><p class="muted">Střih podle typu vlasů a vašeho stylu.</p></article><article class="svc"><div class="svc-n">02</div><h3>Úprava vousů</h3><p class="muted">Tvarování a zastřižení vousů.</p></article><article class="svc"><div class="svc-n">03</div><h3>Styling a úprava vlasů</h3><p class="muted">Úprava účesu na den i na příležitost.</p></article><article class="svc"><div class="svc-n">04</div><h3>Klasické kadeřnické služby</h3><p class="muted">Běžná péče o vlasy v pánském provedení.</p></article></div></div></section>
-<section><div class="wrap"><div class="split">
-    <div><span class="eyebrow">Výhody</span><h2 style="margin-top:14px">Proč si vybrat nás</h2>
-    <p class="muted" style="margin:16px 0 26px;font-size:17px">Pracujeme na sebe, proto si držíme termíny i cenu.</p>
-    <ul class="checks"><li><span class="ic ic-ok" aria-hidden="true">✓</span><span>Otevřeno každý pracovní den od 7 hodin</span></li><li><span class="ic ic-ok" aria-hidden="true">✓</span><span>Pánské kadeřnictví se zaměřením na muže</span></li><li><span class="ic ic-ok" aria-hidden="true">✓</span><span>Termín si domluvíte telefonicky</span></li></ul></div>
-    <div></div>
-  </div></div></section>
-<section><div class="wrap"><div class="sec-top sec-center">
-    <span class="eyebrow">Otázky</span><h2>Časté otázky</h2>
-  </div><div class="faq"><details class="faq-item"><summary><span>Jak se objednám?</span><i aria-hidden="true"></i></summary><p class="muted">Zavolejte v otevírací době a domluvíme termín podle vašich možností.</p></details><details class="faq-item"><summary><span>Kde vás najdu?</span><i aria-hidden="true"></i></summary><p class="muted">Působíme v Ostravě, přesnou adresu najdete v kontaktech na této stránce.</p></details><details class="faq-item"><summary><span>Stříháte i vousy?</span><i aria-hidden="true"></i></summary><p class="muted">Ano, úprava vousů patří k našim službám.</p></details><details class="faq-item"><summary><span>Musím se objednat předem?</span><i aria-hidden="true"></i></summary><p class="muted">Doporučujeme zavolat předem, ať máte termín jistý.</p></details></div></div></section>
-<section class="tight"><div class="wrap"><div class="cta-final">
-    <h2>Ozveme se ještě dnes</h2><p>Domluvíme termín, který vám bude vyhovovat.</p>
-    <div class="cta"><a class="btn btn-main" href="tel:+420607792771">Zavolejte</a></div>
+<div class="poster-tape"><div class="in">
+    <span class="brand">Hair Atelier Martyn Mitter</span>
+    <span class="state" id="state" data-open="false"><i></i><span id="state-text">…</span></span>
+    <span class="grow"></span>
+    <a class="call" href="tel:+420607792771">+420 607 792 771</a>
+  </div></div>
+<main class="">
+  <section class="poster-hero">
+    <img class="object" src="motifs/kadernictvo.webp" alt="Ножницы" width="914" height="503" fetchpriority="high" decoding="async">
+    <div class="in">
+      <h1>Hair Atelier Martyn Mitter</h1>
+      <p class="lead">Hair Atelier Martyn Mitter — Kaderníctvo / kozmetika, Ostrava.</p>
+      <div class="foot">
+        <div class="cta-row">
+          <a class="btn btn-main" href="tel:+420607792771">Zavolat +420 607 792 771</a>
+          
+        </div>
+        <div class="hours"><div class="k">Otevírací doba</div><div class="v">07:00–18:00</div></div>
+      </div>
+    </div>
+  </section>
+  
+  
+  
+  
+  
+  <section class="poster-visit on-dark"><div class="wrap"><div class="grid">
+    <div>
+      <h2>Kontakt</h2>
+      <a class="poster-phone" href="tel:+420607792771">+420 607 792 771</a>
+      <ul><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14s4.5-4 4.5-7.5a4.5 4.5 0 0 0-9 0C3.5 10 8 14 8 14z"/><circle cx="8" cy="6.4" r="1.6"/></svg><span><span class="k">Adresa</span>Střelniční 7/4</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5.2 2.7 3.1 3.6c-.7.3-1.1 1-1 1.8.5 4.6 4.1 8.2 8.7 8.7.8.1 1.5-.3 1.8-1l.9-2.1-3-1.3-1.1 1.2a9 9 0 0 1-3.2-3.2L7.4 6.6 6.1 3.5a1 1 0 0 1 .1-.8z"/></svg><span><span class="k">Telefon</span><a href="tel:+420607792771">+420 607 792 771</a></span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.2" y="4" width="11.6" height="8" rx="1"/><path d="m2.6 4.6 5.4 4 5.4-4"/></svg><span><span class="k">E-mail</span><a href="mailto:607792771@seznam.cz">607792771@seznam.cz</a></span></li></ul>
+      
+    </div>
+    <div><table class="poster-hours" aria-label="Otevírací doba po dnech"><tbody><tr data-day="1"><th scope="row">Pondělí</th><td>07:00–18:00</td></tr><tr data-day="2"><th scope="row">Úterý</th><td>07:00–18:00</td></tr><tr data-day="3"><th scope="row">Středa</th><td>07:00–18:00</td></tr><tr data-day="4"><th scope="row">Čtvrtek</th><td>07:00–18:00</td></tr><tr data-day="5"><th scope="row">Pátek</th><td>07:00–18:00</td></tr></tbody></table></div>
   </div></div></section>
 </main>
-<footer><div class="wrap">
-  <span>Hair Atelier Martyn Mitter · Ostrava</span>
+<div class="poster-bar"><a href="tel:+420607792771"><span>Zavolat</span><span class="state" id="bar-state">+420 607 792 771</span></a></div>
+<script>
+(function () {
+  var from = "07:00", to = "18:00";
+  function minutes(t) { var p = t.split(':'); return Number(p[0]) * 60 + Number(p[1]); }
+  var now = new Date();
+  var mins = now.getHours() * 60 + now.getMinutes();
+  var day = now.getDay();
+  var range = document.querySelector('tr[data-day="' + day + '"]');
+  var isOpen = mins >= minutes(from) && mins < minutes(to) && range;
+  var st = document.getElementById('state');
+  if (st) {
+    st.setAttribute('data-open', String(Boolean(isOpen)));
+    document.getElementById('state-text').textContent = isOpen ? 'Teď otevřeno' : 'Teď zavřeno';
+  }
+  var bar = document.getElementById('bar-state');
+  if (bar) bar.textContent = isOpen ? 'otevřeno do ' + to : 'zavřeno';
+  if (range) range.setAttribute('data-today', 'true');
+})();
+</script>
+
+<footer class="poster-foot"><div class="wrap">
+  <span>Hair Atelier Martyn Mitter — Ostrava</span>
+  
   <span><a href="tel:+420607792771">+420 607 792 771</a></span>
 </div></footer>
-<div class="mobile-bar"><a class="btn btn-main" href="tel:+420607792771">Zavolat</a></div>
 </body>
 </html>
